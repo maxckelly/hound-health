@@ -1,0 +1,3 @@
+-- Seed data for local development.
+-- This file runs automatically after migrations during `supabase db reset`.
+-- Add test users, sample data, etc. here as the schema grows.

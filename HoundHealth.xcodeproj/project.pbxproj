@@ -1,0 +1,763 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03876605AA3EB0584636A69F /* AuthWallViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B5E0B28C7795C3D5853F27 /* AuthWallViewModel.swift */; };
+		0417B85DAED1F419D7341317 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B4527B8115EE56120905 /* Typography.swift */; };
+		097AB2A7D6D29752051E6C93 /* AuthRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0335297D1BCCFD4C4E1CD0E /* AuthRoute.swift */; };
+		0A23050FA1EF97824CB6CF4D /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2DE8379EBBB6208B8CC6124 /* HomeViewModel.swift */; };
+		0ED383E7CE559985BFA74085 /* BCGProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60487DA18E20B79BD3AD790 /* BCGProcessor.swift */; };
+		1CBE84873388AB1132FF2A11 /* SupabaseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EC2241C2A5AA62D65B4D9E2 /* SupabaseClient.swift */; };
+		23860E8186132007BC69D375 /* ButtonStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDF05640DC0EEDFC6685F407 /* ButtonStyles.swift */; };
+		2A88529EAF8CDEEEE370DE10 /* HoundHealthApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CDE7CB8F496FA6EFFF1D69E /* HoundHealthApp.swift */; };
+		3B5E01C140EF70B91D6863FE /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 9677F3BE174AEDC999A53B45 /* Supabase */; };
+		3EF010CFA61DA44C62E9E76E /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE17ECEB5231DB29C918069F /* MainTabView.swift */; };
+		4139D40CD6F14C9B6C81FD19 /* TextFieldStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CD464CC36BBD8963946BD45 /* TextFieldStyles.swift */; };
+		41A4B40B653E2B4553652080 /* BCGProcessorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 865EF006F820E41316A71D18 /* BCGProcessorTests.swift */; };
+		4E9D682CB17F2AA32DDFE6B7 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB6DA626C1644A46F27AFB38 /* Theme.swift */; };
+		578842D4A0B5633C8FC8B718 /* TabNavBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 459C25628357560D0B321366 /* TabNavBar.swift */; };
+		5B54AAAEB695386A12620814 /* Spacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BD544E212A901AE0FB3746F /* Spacing.swift */; };
+		5C426BDB25DF59CCEEE5E7DD /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7025A192E5D0DF6597B7E73 /* RootView.swift */; };
+		63CE2519165805DBC325D205 /* PetAvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54093389928C83F745471919 /* PetAvatarView.swift */; };
+		745795C8B2F128319085304B /* SessionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94CA38CBE9F4128361231AB3 /* SessionRecord.swift */; };
+		74C434E3ABEBE150AA097F3E /* EmailAuthScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BF0915254C8F29986F43D8B /* EmailAuthScreen.swift */; };
+		768A79D39748DB2045CE96F0 /* CodeVerificationScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 538AEF2BA8BF284B6A9ED1F0 /* CodeVerificationScreen.swift */; };
+		7C3FEFB5795755FD663D1144 /* CodeVerificationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20640EF1F95D66E0E392463E /* CodeVerificationViewModel.swift */; };
+		85B5657369A6E149E17E9184 /* LivePolarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB6ED574CEA8BAE91384F6D1 /* LivePolarService.swift */; };
+		AB3B7E3A0C255A2605131523 /* HomeRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24CC2F8A036C7B823035F271 /* HomeRoute.swift */; };
+		AC2DA6D2EA4297339615E3A0 /* AuthQueries.swift in Sources */ = {isa = PBXBuildFile; fileRef = 352761796A02D1C9CCA0C43F /* AuthQueries.swift */; };
+		BA885DD6A736ECD4C046DD29 /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5265CC9BA1C572B15CF363EC /* HomeScreen.swift */; };
+		BAA91C432F8E3DE80054A9ED /* PetSelectScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAA91C422F8E3DE30054A9ED /* PetSelectScreen.swift */; };
+		BAA91C462F8E3E2A0054A9ED /* PetSelectViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAA91C452F8E3E250054A9ED /* PetSelectViewModel.swift */; };
+		BAA91C482F8EFD010054A9ED /* PetSelectRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAA91C472F8EFCF90054A9ED /* PetSelectRoute.swift */; };
+		C7D2D7485C9D6C1C956B2EFF /* EmailAuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34CBE8D6BF17FE7106A1F9A /* EmailAuthViewModel.swift */; };
+		CE5AD0CCD542E94E227B3C44 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6088147ACE739C326A75FA9F /* AppState.swift */; };
+		D58E7C7BCFA6C94B3D520045 /* HealthMetricsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD1CC6CA1227FD1DC2ACE3F /* HealthMetricsService.swift */; };
+		D6D5A6211506252E8F3712CC /* PolarBleSdk in Frameworks */ = {isa = PBXBuildFile; productRef = A798A27A2FC759D7A6B165D8 /* PolarBleSdk */; };
+		D79EF90F08238BA5DA53DEF0 /* AccelerometerSample.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECCF22F6B58086C02AA61E3 /* AccelerometerSample.swift */; };
+		DA5D768A4DB69D7FCCB2D8C8 /* AppTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48BC79DB918D5D5061CEA5BC /* AppTab.swift */; };
+		E7697A261B72543391AE0645 /* AuthMutations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54B9E3E4C505033F2DD273CF /* AuthMutations.swift */; };
+		EE4242D90CA16A4ACCA107AC /* AuthWallScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8E694B8FA184DF68F4AFB0 /* AuthWallScreen.swift */; };
+		EEE510093DF0BF944CAAE882 /* PolarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAD1538ADAB1B686F6B971ED /* PolarService.swift */; };
+		F800B8087131CE4BC6B090D1 /* FakePolarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E9D22D47BEF4F65838B5A2E /* FakePolarService.swift */; };
+		F9163ED1A2442939715F1AAE /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB9D0D5C44664861D2D54EA1 /* AppRouter.swift */; };
+		FC7477AAAB82D8D7373210AE /* HeartRateSample.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FC39D7B3F4C738827592408 /* HeartRateSample.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ABD0F2EB5F512DB7466520BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CD163EB925446052018917FE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0F9348A4F5BA5F648A3A30FF;
+			remoteInfo = HoundHealth;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0CD464CC36BBD8963946BD45 /* TextFieldStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextFieldStyles.swift; sourceTree = "<group>"; };
+		20640EF1F95D66E0E392463E /* CodeVerificationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeVerificationViewModel.swift; sourceTree = "<group>"; };
+		24CC2F8A036C7B823035F271 /* HomeRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeRoute.swift; sourceTree = "<group>"; };
+		2A55B4527B8115EE56120905 /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
+		2CDE7CB8F496FA6EFFF1D69E /* HoundHealthApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoundHealthApp.swift; sourceTree = "<group>"; };
+		33F80E1A343C0CFE7B0F3552 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		352761796A02D1C9CCA0C43F /* AuthQueries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthQueries.swift; sourceTree = "<group>"; };
+		3B299B24D98A6FD5F6E65B4A /* HoundHealth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HoundHealth.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		459C25628357560D0B321366 /* TabNavBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabNavBar.swift; sourceTree = "<group>"; };
+		48BC79DB918D5D5061CEA5BC /* AppTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTab.swift; sourceTree = "<group>"; };
+		5265CC9BA1C572B15CF363EC /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
+		538AEF2BA8BF284B6A9ED1F0 /* CodeVerificationScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeVerificationScreen.swift; sourceTree = "<group>"; };
+		54093389928C83F745471919 /* PetAvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetAvatarView.swift; sourceTree = "<group>"; };
+		54B9E3E4C505033F2DD273CF /* AuthMutations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthMutations.swift; sourceTree = "<group>"; };
+		59017D27B48B944702C9122F /* HoundHealthTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HoundHealthTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6088147ACE739C326A75FA9F /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		6ECCF22F6B58086C02AA61E3 /* AccelerometerSample.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccelerometerSample.swift; sourceTree = "<group>"; };
+		6FC39D7B3F4C738827592408 /* HeartRateSample.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartRateSample.swift; sourceTree = "<group>"; };
+		865EF006F820E41316A71D18 /* BCGProcessorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BCGProcessorTests.swift; sourceTree = "<group>"; };
+		8BF0915254C8F29986F43D8B /* EmailAuthScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailAuthScreen.swift; sourceTree = "<group>"; };
+		94CA38CBE9F4128361231AB3 /* SessionRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRecord.swift; sourceTree = "<group>"; };
+		9BD544E212A901AE0FB3746F /* Spacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spacing.swift; sourceTree = "<group>"; };
+		9E9D22D47BEF4F65838B5A2E /* FakePolarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakePolarService.swift; sourceTree = "<group>"; };
+		9EC2241C2A5AA62D65B4D9E2 /* SupabaseClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseClient.swift; sourceTree = "<group>"; };
+		AAD1538ADAB1B686F6B971ED /* PolarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PolarService.swift; sourceTree = "<group>"; };
+		B0B5E0B28C7795C3D5853F27 /* AuthWallViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthWallViewModel.swift; sourceTree = "<group>"; };
+		B2DE8379EBBB6208B8CC6124 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		BAA91C422F8E3DE30054A9ED /* PetSelectScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetSelectScreen.swift; sourceTree = "<group>"; };
+		BAA91C452F8E3E250054A9ED /* PetSelectViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetSelectViewModel.swift; sourceTree = "<group>"; };
+		BAA91C472F8EFCF90054A9ED /* PetSelectRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetSelectRoute.swift; sourceTree = "<group>"; };
+		BB8E694B8FA184DF68F4AFB0 /* AuthWallScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthWallScreen.swift; sourceTree = "<group>"; };
+		CB6DA626C1644A46F27AFB38 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		CB6ED574CEA8BAE91384F6D1 /* LivePolarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivePolarService.swift; sourceTree = "<group>"; };
+		D34CBE8D6BF17FE7106A1F9A /* EmailAuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailAuthViewModel.swift; sourceTree = "<group>"; };
+		D7025A192E5D0DF6597B7E73 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		DDF05640DC0EEDFC6685F407 /* ButtonStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonStyles.swift; sourceTree = "<group>"; };
+		EB9D0D5C44664861D2D54EA1 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		EE17ECEB5231DB29C918069F /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		F0335297D1BCCFD4C4E1CD0E /* AuthRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRoute.swift; sourceTree = "<group>"; };
+		F60487DA18E20B79BD3AD790 /* BCGProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BCGProcessor.swift; sourceTree = "<group>"; };
+		FAD1CC6CA1227FD1DC2ACE3F /* HealthMetricsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthMetricsService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7828EB043E195159A9EACE49 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6D5A6211506252E8F3712CC /* PolarBleSdk in Frameworks */,
+				3B5E01C140EF70B91D6863FE /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		02B011FBD14D7DCCD17C9E76 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				DDF05640DC0EEDFC6685F407 /* ButtonStyles.swift */,
+				9BD544E212A901AE0FB3746F /* Spacing.swift */,
+				0CD464CC36BBD8963946BD45 /* TextFieldStyles.swift */,
+				CB6DA626C1644A46F27AFB38 /* Theme.swift */,
+				2A55B4527B8115EE56120905 /* Typography.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		0BF90288FB0C558FF9566B22 /* Sensors */ = {
+			isa = PBXGroup;
+			children = (
+				6A0FED99C09DF6A633545E15 /* HealthMetrics */,
+				F332A9843ABEF4C8AEAAFC39 /* Polar */,
+				9E8306D536F5BEAC248BA027 /* SignalProcessing */,
+			);
+			path = Sensors;
+			sourceTree = "<group>";
+		};
+		0E2C54368BFB386ABE0A38BA /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				6352AF5FE60DFA912434AD10 /* API */,
+				E0E0AADAFB00B6247E19B5C9 /* models */,
+				3FE232FD350E34100B0684A0 /* Screens */,
+				F0335297D1BCCFD4C4E1CD0E /* AuthRoute.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		16B150626958604E168F6CCF /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B9F5220DA4D51E28439C3731 /* Models */,
+				B7EB2694F4E472D14CDF7B96 /* Supabase */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		1C5AA2AEBCF66610E76FE0F0 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				54093389928C83F745471919 /* PetAvatarView.swift */,
+				459C25628357560D0B321366 /* TabNavBar.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		2298446DD74D0E7590A06BD9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3B299B24D98A6FD5F6E65B4A /* HoundHealth.app */,
+				59017D27B48B944702C9122F /* HoundHealthTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3FE232FD350E34100B0684A0 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				BB8E694B8FA184DF68F4AFB0 /* AuthWallScreen.swift */,
+				538AEF2BA8BF284B6A9ED1F0 /* CodeVerificationScreen.swift */,
+				8BF0915254C8F29986F43D8B /* EmailAuthScreen.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		512DB6B7DF1F1F673B2B90FE = {
+			isa = PBXGroup;
+			children = (
+				9ECAC33365859D3DE15A5B53 /* HoundHealth */,
+				B0381287E77C925BACE9DCCF /* HoundHealthTests */,
+				2298446DD74D0E7590A06BD9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6352AF5FE60DFA912434AD10 /* API */ = {
+			isa = PBXGroup;
+			children = (
+				54B9E3E4C505033F2DD273CF /* AuthMutations.swift */,
+				352761796A02D1C9CCA0C43F /* AuthQueries.swift */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+		6A0FED99C09DF6A633545E15 /* HealthMetrics */ = {
+			isa = PBXGroup;
+			children = (
+				FAD1CC6CA1227FD1DC2ACE3F /* HealthMetricsService.swift */,
+			);
+			path = HealthMetrics;
+			sourceTree = "<group>";
+		};
+		8889737E7DB719456D97B440 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				0E2C54368BFB386ABE0A38BA /* Auth */,
+				C67D216F7EFB38B6C3550F74 /* Home */,
+				D5A67C566A28B3C99E025A8C /* PetSelect */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		9303A8B1A32ACF4BD5D9730E /* screens */ = {
+			isa = PBXGroup;
+			children = (
+				5265CC9BA1C572B15CF363EC /* HomeScreen.swift */,
+				B2DE8379EBBB6208B8CC6124 /* HomeViewModel.swift */,
+			);
+			path = screens;
+			sourceTree = "<group>";
+		};
+		9E8306D536F5BEAC248BA027 /* SignalProcessing */ = {
+			isa = PBXGroup;
+			children = (
+				F60487DA18E20B79BD3AD790 /* BCGProcessor.swift */,
+			);
+			path = SignalProcessing;
+			sourceTree = "<group>";
+		};
+		9ECAC33365859D3DE15A5B53 /* HoundHealth */ = {
+			isa = PBXGroup;
+			children = (
+				F7B09705A37CA2E8DAA62025 /* AppShell */,
+				1C5AA2AEBCF66610E76FE0F0 /* Components */,
+				16B150626958604E168F6CCF /* Core */,
+				02B011FBD14D7DCCD17C9E76 /* DesignSystem */,
+				8889737E7DB719456D97B440 /* Modules */,
+				0BF90288FB0C558FF9566B22 /* Sensors */,
+				2CDE7CB8F496FA6EFFF1D69E /* HoundHealthApp.swift */,
+				33F80E1A343C0CFE7B0F3552 /* Info.plist */,
+			);
+			path = HoundHealth;
+			sourceTree = "<group>";
+		};
+		B0381287E77C925BACE9DCCF /* HoundHealthTests */ = {
+			isa = PBXGroup;
+			children = (
+				865EF006F820E41316A71D18 /* BCGProcessorTests.swift */,
+			);
+			path = HoundHealthTests;
+			sourceTree = "<group>";
+		};
+		B7EB2694F4E472D14CDF7B96 /* Supabase */ = {
+			isa = PBXGroup;
+			children = (
+				9EC2241C2A5AA62D65B4D9E2 /* SupabaseClient.swift */,
+			);
+			path = Supabase;
+			sourceTree = "<group>";
+		};
+		B9F5220DA4D51E28439C3731 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6ECCF22F6B58086C02AA61E3 /* AccelerometerSample.swift */,
+				6FC39D7B3F4C738827592408 /* HeartRateSample.swift */,
+				94CA38CBE9F4128361231AB3 /* SessionRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BAA91C412F8E3DDB0054A9ED /* screens */ = {
+			isa = PBXGroup;
+			children = (
+				BAA91C422F8E3DE30054A9ED /* PetSelectScreen.swift */,
+			);
+			path = screens;
+			sourceTree = "<group>";
+		};
+		BAA91C442F8E3E1C0054A9ED /* models */ = {
+			isa = PBXGroup;
+			children = (
+				BAA91C452F8E3E250054A9ED /* PetSelectViewModel.swift */,
+			);
+			path = models;
+			sourceTree = "<group>";
+		};
+		C67D216F7EFB38B6C3550F74 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				9303A8B1A32ACF4BD5D9730E /* screens */,
+				24CC2F8A036C7B823035F271 /* HomeRoute.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		D5A67C566A28B3C99E025A8C /* PetSelect */ = {
+			isa = PBXGroup;
+			children = (
+				BAA91C442F8E3E1C0054A9ED /* models */,
+				BAA91C412F8E3DDB0054A9ED /* screens */,
+				BAA91C472F8EFCF90054A9ED /* PetSelectRoute.swift */,
+			);
+			path = PetSelect;
+			sourceTree = "<group>";
+		};
+		E0E0AADAFB00B6247E19B5C9 /* models */ = {
+			isa = PBXGroup;
+			children = (
+				B0B5E0B28C7795C3D5853F27 /* AuthWallViewModel.swift */,
+				20640EF1F95D66E0E392463E /* CodeVerificationViewModel.swift */,
+				D34CBE8D6BF17FE7106A1F9A /* EmailAuthViewModel.swift */,
+			);
+			path = models;
+			sourceTree = "<group>";
+		};
+		F332A9843ABEF4C8AEAAFC39 /* Polar */ = {
+			isa = PBXGroup;
+			children = (
+				9E9D22D47BEF4F65838B5A2E /* FakePolarService.swift */,
+				CB6ED574CEA8BAE91384F6D1 /* LivePolarService.swift */,
+				AAD1538ADAB1B686F6B971ED /* PolarService.swift */,
+			);
+			path = Polar;
+			sourceTree = "<group>";
+		};
+		F7B09705A37CA2E8DAA62025 /* AppShell */ = {
+			isa = PBXGroup;
+			children = (
+				EB9D0D5C44664861D2D54EA1 /* AppRouter.swift */,
+				6088147ACE739C326A75FA9F /* AppState.swift */,
+				48BC79DB918D5D5061CEA5BC /* AppTab.swift */,
+				EE17ECEB5231DB29C918069F /* MainTabView.swift */,
+				D7025A192E5D0DF6597B7E73 /* RootView.swift */,
+			);
+			path = AppShell;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0F9348A4F5BA5F648A3A30FF /* HoundHealth */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 21E87FDF45DC5EE16B29795E /* Build configuration list for PBXNativeTarget "HoundHealth" */;
+			buildPhases = (
+				6C8B10BB7F38593A788391D9 /* Sources */,
+				7828EB043E195159A9EACE49 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HoundHealth;
+			packageProductDependencies = (
+				A798A27A2FC759D7A6B165D8 /* PolarBleSdk */,
+				9677F3BE174AEDC999A53B45 /* Supabase */,
+			);
+			productName = HoundHealth;
+			productReference = 3B299B24D98A6FD5F6E65B4A /* HoundHealth.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D0C93D19D856163904735636 /* HoundHealthTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3BFD8AEBC2872EDF93E22A14 /* Build configuration list for PBXNativeTarget "HoundHealthTests" */;
+			buildPhases = (
+				E67864217D42A3B061E08FB1 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BB6813DAE5582DF67E2CF6DD /* PBXTargetDependency */,
+			);
+			name = HoundHealthTests;
+			packageProductDependencies = (
+			);
+			productName = HoundHealthTests;
+			productReference = 59017D27B48B944702C9122F /* HoundHealthTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CD163EB925446052018917FE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					0F9348A4F5BA5F648A3A30FF = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					D0C93D19D856163904735636 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = C5C1CADD2B13F70217D1DF64 /* Build configuration list for PBXProject "HoundHealth" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 512DB6B7DF1F1F673B2B90FE;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				464AA6F2FFA0FF9B4C5B3963 /* XCRemoteSwiftPackageReference "polar-ble-sdk" */,
+				4DC742767F0691A9FDBEBBF4 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2298446DD74D0E7590A06BD9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0F9348A4F5BA5F648A3A30FF /* HoundHealth */,
+				D0C93D19D856163904735636 /* HoundHealthTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6C8B10BB7F38593A788391D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D79EF90F08238BA5DA53DEF0 /* AccelerometerSample.swift in Sources */,
+				F9163ED1A2442939715F1AAE /* AppRouter.swift in Sources */,
+				CE5AD0CCD542E94E227B3C44 /* AppState.swift in Sources */,
+				DA5D768A4DB69D7FCCB2D8C8 /* AppTab.swift in Sources */,
+				E7697A261B72543391AE0645 /* AuthMutations.swift in Sources */,
+				BAA91C482F8EFD010054A9ED /* PetSelectRoute.swift in Sources */,
+				AC2DA6D2EA4297339615E3A0 /* AuthQueries.swift in Sources */,
+				097AB2A7D6D29752051E6C93 /* AuthRoute.swift in Sources */,
+				EE4242D90CA16A4ACCA107AC /* AuthWallScreen.swift in Sources */,
+				03876605AA3EB0584636A69F /* AuthWallViewModel.swift in Sources */,
+				0ED383E7CE559985BFA74085 /* BCGProcessor.swift in Sources */,
+				23860E8186132007BC69D375 /* ButtonStyles.swift in Sources */,
+				768A79D39748DB2045CE96F0 /* CodeVerificationScreen.swift in Sources */,
+				7C3FEFB5795755FD663D1144 /* CodeVerificationViewModel.swift in Sources */,
+				74C434E3ABEBE150AA097F3E /* EmailAuthScreen.swift in Sources */,
+				C7D2D7485C9D6C1C956B2EFF /* EmailAuthViewModel.swift in Sources */,
+				F800B8087131CE4BC6B090D1 /* FakePolarService.swift in Sources */,
+				D58E7C7BCFA6C94B3D520045 /* HealthMetricsService.swift in Sources */,
+				BAA91C432F8E3DE80054A9ED /* PetSelectScreen.swift in Sources */,
+				FC7477AAAB82D8D7373210AE /* HeartRateSample.swift in Sources */,
+				AB3B7E3A0C255A2605131523 /* HomeRoute.swift in Sources */,
+				BA885DD6A736ECD4C046DD29 /* HomeScreen.swift in Sources */,
+				0A23050FA1EF97824CB6CF4D /* HomeViewModel.swift in Sources */,
+				2A88529EAF8CDEEEE370DE10 /* HoundHealthApp.swift in Sources */,
+				85B5657369A6E149E17E9184 /* LivePolarService.swift in Sources */,
+				3EF010CFA61DA44C62E9E76E /* MainTabView.swift in Sources */,
+				63CE2519165805DBC325D205 /* PetAvatarView.swift in Sources */,
+				EEE510093DF0BF944CAAE882 /* PolarService.swift in Sources */,
+				5C426BDB25DF59CCEEE5E7DD /* RootView.swift in Sources */,
+				BAA91C462F8E3E2A0054A9ED /* PetSelectViewModel.swift in Sources */,
+				745795C8B2F128319085304B /* SessionRecord.swift in Sources */,
+				5B54AAAEB695386A12620814 /* Spacing.swift in Sources */,
+				1CBE84873388AB1132FF2A11 /* SupabaseClient.swift in Sources */,
+				578842D4A0B5633C8FC8B718 /* TabNavBar.swift in Sources */,
+				4139D40CD6F14C9B6C81FD19 /* TextFieldStyles.swift in Sources */,
+				4E9D682CB17F2AA32DDFE6B7 /* Theme.swift in Sources */,
+				0417B85DAED1F419D7341317 /* Typography.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E67864217D42A3B061E08FB1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41A4B40B653E2B4553652080 /* BCGProcessorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BB6813DAE5582DF67E2CF6DD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0F9348A4F5BA5F648A3A30FF /* HoundHealth */;
+			targetProxy = ABD0F2EB5F512DB7466520BD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		20080100FDD4ADBB06CAB357 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.houndhealth.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HoundHealth.app/HoundHealth";
+			};
+			name = Release;
+		};
+		5DFE2D86B4DB529641C333CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HoundHealth/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.houndhealth.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6D669D6E5AA00709AB4AAF61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		8F77011CB36C23AB5E998996 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HoundHealth/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.houndhealth.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AEC5480E527B1813833504D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.houndhealth.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HoundHealth.app/HoundHealth";
+			};
+			name = Debug;
+		};
+		B06B6691F2DCE274451B2B03 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		21E87FDF45DC5EE16B29795E /* Build configuration list for PBXNativeTarget "HoundHealth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F77011CB36C23AB5E998996 /* Debug */,
+				5DFE2D86B4DB529641C333CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3BFD8AEBC2872EDF93E22A14 /* Build configuration list for PBXNativeTarget "HoundHealthTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AEC5480E527B1813833504D7 /* Debug */,
+				20080100FDD4ADBB06CAB357 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C5C1CADD2B13F70217D1DF64 /* Build configuration list for PBXProject "HoundHealth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D669D6E5AA00709AB4AAF61 /* Debug */,
+				B06B6691F2DCE274451B2B03 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		464AA6F2FFA0FF9B4C5B3963 /* XCRemoteSwiftPackageReference "polar-ble-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/polarofficial/polar-ble-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+		4DC742767F0691A9FDBEBBF4 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase-community/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9677F3BE174AEDC999A53B45 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4DC742767F0691A9FDBEBBF4 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		A798A27A2FC759D7A6B165D8 /* PolarBleSdk */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 464AA6F2FFA0FF9B4C5B3963 /* XCRemoteSwiftPackageReference "polar-ble-sdk" */;
+			productName = PolarBleSdk;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CD163EB925446052018917FE /* Project object */;
+}
